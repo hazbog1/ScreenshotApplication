@@ -5,6 +5,7 @@ from pynput import mouse
 import time
 import os
 import threading
+import ctypes
 
 flavour = "0.1"
 Courier1 = ("Courier", 10, "bold")
